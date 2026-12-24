@@ -56,6 +56,6 @@ A section with a `platform` is refused until the scope has that platform. Text m
 ## Checks
 
     npm run lint
-    npm test
+    npm test                 # includes: the contact form logs nothing a visitor wrote
     npm run build
     npm run check:public     # no draft, ad ID, key or unannounced platform; app-ads.txt readable

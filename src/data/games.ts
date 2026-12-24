@@ -28,7 +28,7 @@ const records: Game[] = [
       },
       {
         topic: "Lost progress",
-        text: "Naval Credits, items, records and settings are saved only on your device. Uninstalling the game, clearing its storage or changing devices can erase them. Support has no copy and can’t restore them. If your device’s backup was on, they may return when you reinstall the game, but this isn’t certain.",
+        text: "Naval Credits, items, records and settings are saved only on your device. Uninstalling the game, clearing its storage or changing devices can erase them. Support has no copy and can’t restore them. If your device’s backup was on, your Naval Credits, items and records may return when you reinstall the game, but this isn’t certain. Your settings won’t.",
       },
       {
         topic: "Ads and continuing a run",

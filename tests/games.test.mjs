@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { sellerProblems } from "../scripts/app-ads.mjs";
 import { gameProblems } from "../src/lib/game-rules.ts";
@@ -247,4 +248,13 @@ test("app-ads.txt: readable sellers, no repeats, plain text with a last newline"
     /publisher ID/,
   );
   says(f("# nobody\n"), /names no seller/);
+});
+
+test("app-ads.txt: the published file is the one line the owner compared with AdMob", () => {
+  const bytes = readFileSync("public/app-ads.txt");
+  assert.deepEqual(sellerProblems(bytes), []);
+  assert.equal(
+    bytes.toString("utf8"),
+    "google.com, pub-9177934628990241, DIRECT, f08c47fec0942fa0\n",
+  );
 });
