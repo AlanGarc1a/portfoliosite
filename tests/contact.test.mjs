@@ -72,3 +72,35 @@ test("contact form: an error that quotes the visitor is logged by kind only", as
   assert.deepEqual(r.logged, ["Contact form: message not sent SyntaxError"]);
   quiet(r);
 });
+
+test("contact form: a refusal by the mail service is a failure, logged by kind only", async () => {
+  for (const [status, name] of [
+    [401, "validation_error"],
+    [429, "rate_limit_exceeded"],
+    [500, "application_error"],
+  ]) {
+    const r = await send(VISITOR, () =>
+      Response.json(
+        {
+          statusCode: status,
+          name,
+          message: `refused: ${JSON.stringify(VISITOR)}`,
+        },
+        { status },
+      ),
+    );
+    assert.equal(r.status, 502);
+    assert.deepEqual(r.answer, { error: "Failed to send message" });
+    assert.deepEqual(r.logged, [`Contact form: message not sent ${name}`]);
+    quiet(r);
+  }
+});
+
+test("contact form: a mail service that cannot be reached is a failure", async () => {
+  const r = await send(VISITOR, () => {
+    throw new TypeError("fetch failed");
+  });
+  assert.equal(r.status, 502);
+  assert.deepEqual(r.answer, { error: "Failed to send message" });
+  quiet(r);
+});

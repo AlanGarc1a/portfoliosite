@@ -18,12 +18,21 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    await resend.emails.send({
+    // The mail service answers a refusal instead of failing, so its answer has to be read.
+    const { error } = await resend.emails.send({
       from: "contact@alanxgarcia.dev",
       to: "alangarcia2096@gmail.com",
       subject: `Portfolio message from ${name}`,
       text: `From: ${name} (${email})\n\n${message}`,
     });
+
+    if (error) {
+      console.error("Contact form: message not sent", error.name);
+      return NextResponse.json(
+        { error: "Failed to send message" },
+        { status: 502 },
+      );
+    }
 
     return NextResponse.json({ success: true });
   } catch (error) {
