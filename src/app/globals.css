@@ -29,6 +29,25 @@
     scroll-behavior: smooth;
   }
 
+  /* With reduced motion, or no scripts to run it, there is no entrance: just the content. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    [data-fade-in] {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
+  @media (scripting: none) {
+    [data-fade-in] {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
   body {
     font-family: var(--font-sans);
   }

@@ -7,6 +7,7 @@ import Footer from "@/components/footer";
 import FadeInSection from "@/components/fade-in-section";
 import Journey from "@/components/experience";
 import Skills from "@/components/skills";
+import Games from "@/components/games";
 
 export default function Home() {
   return (
@@ -22,6 +23,9 @@ export default function Home() {
         </FadeInSection>
         <FadeInSection>
           <Projects />
+        </FadeInSection>
+        <FadeInSection>
+          <Games />
         </FadeInSection>
         <FadeInSection>
           <Skills />
