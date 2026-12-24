@@ -1,9 +1,23 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import { test } from "node:test";
 import { sellerProblems } from "../scripts/app-ads.mjs";
 import { gameProblems } from "../src/lib/game-rules.ts";
-import { publishProblems, shapeProblems } from "../src/lib/document-rules.ts";
+import {
+  needsItsPages,
+  publishProblems,
+  shapeProblems,
+} from "../src/lib/document-rules.ts";
 import { availability, isPublic, storeButtons } from "../src/lib/platforms.ts";
 
 const android = { state: "coming-soon", inPolicy: true };
@@ -257,4 +271,74 @@ test("app-ads.txt: the published file is the one line the owner compared with Ad
     bytes.toString("utf8"),
     "google.com, pub-9177934628990241, DIRECT, f08c47fec0942fa0\n",
   );
+});
+
+test("a visible game that its pages cover needs them; a hidden or uncovered one does not", () => {
+  assert.equal(needsItsPages(game()), true);
+  assert.equal(needsItsPages(game({ policy: undefined })), false);
+  assert.equal(
+    needsItsPages(
+      game({ platforms: { android: { ...android, inPolicy: false } } }),
+    ),
+    false,
+  );
+  assert.equal(needsItsPages(game({ platforms: { ios: planned } })), false);
+});
+
+test("publish:policy: both pages get today's date, and not a word changes", () => {
+  const work = mkdtempSync(join(tmpdir(), "publish "));
+  try {
+    const drafts = join(work, "drafts", "sample-game");
+    mkdirSync(drafts, { recursive: true });
+    const draft = (kind) =>
+      page({
+        kind,
+        status: "draft",
+        approval: null,
+        effectiveDate: null,
+        revisedDate: null,
+        scope: [{ platform: "android", versions: "1.0", reviewedOn: null }],
+      });
+    for (const kind of ["privacy", "privacy-choices"])
+      writeFileSync(join(drafts, `${kind}.json`), JSON.stringify(draft(kind)));
+    const run = (...args) =>
+      spawnSync(
+        process.execPath,
+        [resolve("scripts/publish-policy.mjs"), join(work, "drafts"), ...args],
+        { cwd: work, encoding: "utf8" },
+      );
+    const out = join(work, "content", "policies", "sample-game");
+
+    for (const bad of [
+      [],
+      ["--approved=2026-12-24"],
+      ["--approved=2026-12-24", "--reviewed=soon"],
+      ["--approved=2999-01-01", "--reviewed=2026-12-25"],
+    ]) {
+      assert.notEqual(run(...bad).status, 0, bad.join(" "));
+      assert.equal(existsSync(out), false);
+    }
+    const good = ["--approved=2026-12-24", "--reviewed=2026-12-24"];
+    assert.equal(run(...good).status, 0);
+    const d = new Date();
+    const two = (n) => String(n).padStart(2, "0");
+    const today = `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+    for (const kind of ["privacy", "privacy-choices"]) {
+      const now = JSON.parse(readFileSync(join(out, `${kind}.json`), "utf8"));
+      assert.equal(now.status, "approved");
+      assert.equal(now.effectiveDate, today);
+      assert.equal(now.revisedDate, today);
+      assert.deepEqual(now.approval, { by: "Alan Garcia", date: "2026-12-24" });
+      assert.equal(now.scope[0].reviewedOn, "2026-12-24");
+      const { title, intro, sections } = draft(kind);
+      assert.deepEqual(
+        [now.title, now.intro, now.sections],
+        [title, intro, sections],
+      );
+    }
+    // published pages are never written over
+    assert.notEqual(run(...good).status, 0);
+  } finally {
+    rmSync(work, { recursive: true, force: true });
+  }
 });

@@ -42,10 +42,17 @@ your own computer, from a folder that holds `<name>/privacy.json` and
 
     npm run preview:policy -- <that folder>     # http://127.0.0.1:3100
 
-To publish, copy the two approved files to `content/policies/<name>/`, each with
-`status: "approved"`, `approval` (who and when), `effectiveDate`, `revisedDate`, `version`
-and, for each platform in `scope`, `reviewedOn`: the day its text was checked against the
-build that ships. The pages and the links to them appear with the next build, together. The
+To publish, on the day the site is deployed:
+
+    npm run publish:policy -- <that folder> --approved=<day> --reviewed=<day>
+
+It copies the two files to `content/policies/<name>/` with `status: "approved"`, the approval,
+**today as the effective and revision date of both**, and `reviewedOn` for each platform: the
+day the text was checked against the build that ships. The words are not touched. If the
+deployment slips to another day, delete the copies and run it again.
+
+**The site and the privacy pages go out together:** a production build on Vercel stops while a
+visible game's pages are missing, and the site that is up stays up. The pages and the links to them appear with the next build, together. The
 addresses never change: later revisions edit the same files, with a new version and
 revision date.
 

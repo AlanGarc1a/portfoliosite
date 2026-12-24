@@ -62,6 +62,17 @@ export function shapeProblems(
   return out;
 }
 
+/**
+ * A game that visitors can see, whose record says that its privacy pages cover it, does not go
+ * to the live site without them.
+ */
+export const needsItsPages = (game: Game): boolean =>
+  Boolean(game.policy) &&
+  PLATFORM_IDS.some((id) => {
+    const p = game.platforms[id];
+    return p !== undefined && p.inPolicy && p.state !== "planned";
+  });
+
 /** What still keeps it from being published. Empty: it may be. */
 export function publishProblems(
   d: PrivacyDocument,
