@@ -1,0 +1,225 @@
+{
+  "kind": "privacy",
+  "game": "flak-tide",
+  "title": "Flak Tide: Naval Air Defense — Privacy Policy",
+  "status": "approved",
+  "version": "1.0",
+  "effectiveDate": "2026-12-24",
+  "revisedDate": "2026-12-24",
+  "approval": {
+    "by": "Alan Garcia",
+    "date": "2026-12-24"
+  },
+  "scope": [
+    {
+      "platform": "android",
+      "versions": "version 1.0 and later",
+      "reviewedOn": "2026-12-24"
+    }
+  ],
+  "intro": [
+    "This policy is about Flak Tide: Naval Air Defense, a game for Android made by Alan Garcia. It explains what information the game handles, who receives it and what you can do about it.",
+    "Flak Tide is intended for people aged 13 and over.",
+    "In short: you play without an account. Your progress is stored on your device, and Alan does not receive it. The game is free because it shows ads from Google, and Google receives information from your device to provide them. The game asks Google only for ads that are not personalized to you."
+  ],
+  "sections": [
+    {
+      "id": "on-your-device",
+      "heading": "What stays on your device",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The game saves these on your device so that it can carry on where you left off:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "your settings: music, sound, joystick side and joystick opacity",
+            "your personal records: highest wave, most enemies destroyed and most bosses defeated",
+            "your Naval Credits and the items in your arsenal",
+            "a short record of runs you continued with Naval Credits, so that you are not charged twice",
+            "the sizes of ad banners that fit your screen"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The game also keeps a second copy of your progress on your device: your records, Naval Credits, items and the runs you continued. It is there so that Android’s backup can bring your progress back. See “Keeping and deleting information” below."
+        },
+        {
+          "type": "p",
+          "text": "The game does not send your settings, records, Naval Credits or items to Alan or to Google’s ad service. Naval Credits are earned by playing. They cannot be bought and have no value outside the game."
+        }
+      ]
+    },
+    {
+      "id": "ads",
+      "heading": "Ads, and what Google receives",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The game shows banner ads on the main menu and on some Game Over screens. After your first defeat in a run you can also choose to watch a video ad to continue. You never have to watch one."
+        },
+        {
+          "type": "p",
+          "text": "The game asks Google for non-personalized ads only. This is the same for every player, wherever you are and whatever your age. Non-personalized ads are not chosen from your past activity, such as apps you used, sites you visited or things you searched for."
+        },
+        {
+          "type": "p",
+          "text": "Non-personalized does not mean that no information is used. These ads can still depend on the game you are playing and on your general location, such as your city. Google still uses identifiers, such as your advertising ID, to limit how often you see the same ad and to count how ads perform. See [Google’s explanation of non-personalized ads](https://support.google.com/admob/answer/7676680)."
+        },
+        {
+          "type": "p",
+          "text": "The ads come from Google AdMob. When the game is allowed to request ads, Google’s software in the game collects:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "your device’s IP address, which can be used to estimate your general location",
+            "identifiers, such as your device’s advertising ID and an ID that Android gives to a developer’s apps",
+            "how you interact with the app and its ads, such as opening the app, taps and video views",
+            "performance information, such as crashes, start-up time and energy use"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The game does not ask for permission to use your device’s location."
+        },
+        {
+          "type": "p",
+          "text": "Google uses this information to provide and measure ads, for analytics and to prevent fraud. Google may share it with the advertising companies it works with, and handles it under its own policy: [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)."
+        }
+      ]
+    },
+    {
+      "id": "what-alan-sees",
+      "heading": "What Alan receives",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google gives Alan reports about how the ads and the game are doing, such as how many ads were shown, how much they earned, how many people installed the game and how often it crashed. Alan does not receive your IP address, advertising ID or ad history from these reports, and does not use them to identify you."
+        },
+        {
+          "type": "p",
+          "text": "Alan also receives anything you send by email. See “When you contact support” below."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "heading": "Your choices about ads",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Each time it starts, the game asks Google’s consent tool whether you need to be asked about ads. If you do, a message appears on the main menu, and the game requests no ads until you have answered.",
+            "If your answer can be changed later, open Settings from the main menu and choose PRIVACY OPTIONS. The button is there only when Google’s consent tool says it must be offered.",
+            "Whatever you answer, the game asks for non-personalized ads only. Refusing does not stop you from playing. You may then see fewer ads or none, and the video that continues a run may not be offered.",
+            "If the game cannot check your consent, for example because you are offline, it runs without ads.",
+            "You can reset or delete your advertising ID in Android’s settings, usually under Privacy, then Ads. Google explains how on its [advertising ID page](https://support.google.com/googleplay/answer/3405269).",
+            "If you have a Google Account, you can manage how Google personalizes ads in other apps and on websites in [My Ad Center](https://myadcenter.google.com/)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[Privacy choices](/games/flak-tide/privacy-choices) explains each of these step by step, and how to erase your progress."
+        },
+        {
+          "type": "p",
+          "text": "Depending on where you live, the law may give you other rights over information about you. For anything Alan holds, use the address under “Contact”. For what Google holds, use Google’s controls above."
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "heading": "When you contact support",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you email support, Alan receives your email address, your message and anything you attach, and uses them to answer you and fix problems. The mailbox is provided by Google’s Gmail."
+        },
+        {
+          "type": "p",
+          "text": "Please don’t send passwords, advertising IDs or payment details, and cover personal information in screenshots."
+        },
+        {
+          "type": "p",
+          "text": "Support messages and their attachments are kept for 90 days after your question is resolved, and then deleted. You can ask for yours to be deleted sooner. Alan will do that when the request is valid, unless the law requires them to be kept."
+        }
+      ]
+    },
+    {
+      "id": "keeping-and-deleting",
+      "heading": "Keeping and deleting information",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Progress on your device stays until you remove it. To erase it, open Android’s settings for Flak Tide and clear the app’s storage, or uninstall the game.",
+            "Alan has no copy of your progress and cannot restore it. If it is erased or your device is lost, it may be gone for good.",
+            "If backup is turned on for your device, Android may keep a copy of your progress in your Google Account, or move it to a new device, and bring it back when you install the game again. The game lets Android copy your records, Naval Credits, items and the runs you continued, and nothing else: not your settings, and not your choices about ads. The copy can remain after you uninstall. You can manage it in [your device’s backup settings](https://support.google.com/android/answer/2819582).",
+            "Google decides how long it keeps the information it collects for ads. See [how Google retains data](https://policies.google.com/technologies/retention).",
+            "Support messages are deleted 90 days after your question is resolved. To have yours deleted sooner, email the address below from the address you used."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "heading": "How information is protected",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google states that its ad software encrypts the information it sends from your device. Your progress is kept in the game’s own storage, which Android separates from other apps. No way of storing or sending information is completely secure."
+        }
+      ]
+    },
+    {
+      "id": "children",
+      "heading": "Age and children",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Flak Tide is intended for teenagers and adults aged 13 and over. It is not meant for children under 13."
+        },
+        {
+          "type": "p",
+          "text": "The game has no accounts, no chat and no way to contact other players, and it does not ask for anyone’s name or age. If you believe a child under 13 has sent personal information to support, email the address below and it will be deleted."
+        }
+      ]
+    },
+    {
+      "id": "this-website",
+      "heading": "This website",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Flak Tide pages on this website have no ads, no analytics and no cookies of their own, and nothing you do on them changes your choices in the game. As with any website, the company that hosts them, Vercel, processes technical information such as your IP address to deliver them to you."
+        },
+        {
+          "type": "p",
+          "text": "The contact form on this website’s home page is separate from the game. If you use it, the name, email address and message you enter are sent to Alan by email through a mail service, Resend. For help with the game, please use the support address below instead."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "Changes to this policy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If the way the game handles information changes, this page will be updated at the same address with a new version and revision date."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Alan Garcia, developer of Flak Tide: [alangarcia2096@gmail.com](mailto:alangarcia2096@gmail.com?subject=Flak%20Tide%20privacy%20inquiry). You can use this address for any privacy question or request. For help with the game, see [support](/games/support)."
+        }
+      ]
+    }
+  ]
+}

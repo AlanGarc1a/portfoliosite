@@ -1,0 +1,145 @@
+{
+  "kind": "privacy-choices",
+  "game": "flak-tide",
+  "title": "Flak Tide: Naval Air Defense — Privacy Choices",
+  "status": "approved",
+  "version": "1.0",
+  "effectiveDate": "2026-12-24",
+  "revisedDate": "2026-12-24",
+  "approval": {
+    "by": "Alan Garcia",
+    "date": "2026-12-24"
+  },
+  "scope": [
+    {
+      "platform": "android",
+      "versions": "version 1.0 and later",
+      "reviewedOn": "2026-12-24"
+    }
+  ],
+  "intro": [
+    "These are the choices you have about your information in Flak Tide: Naval Air Defense, and how to use each one. You don’t need an account for any of them.",
+    "The [privacy policy](/games/flak-tide/privacy) explains what information the game handles and who receives it."
+  ],
+  "sections": [
+    {
+      "id": "ads",
+      "heading": "Change your ad choices",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Flak Tide asks Google for non-personalized ads only, for every player. You don’t have to do anything to get that. Where you are also asked for a choice about ads, you can change it like this:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open Flak Tide with an internet connection.",
+            "On the main menu, choose SETTINGS.",
+            "Choose PRIVACY OPTIONS and make your choice."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you don’t see PRIVACY OPTIONS, Google’s consent tool has not told the game to offer it. That depends on where you are. It is also missing when the game could not check, for example because it started offline: close the game, connect and open it again. The Settings you open from a paused game do not have this button."
+        },
+        {
+          "type": "p",
+          "text": "Your new choice applies to ads requested after you make it. The game drops any ad it had already loaded. It does not take back information Google received earlier."
+        },
+        {
+          "type": "p",
+          "text": "Whatever you choose, the game does not ask for personalized ads. Refusing does not stop you from playing. You may then see fewer ads or none, and the video that continues a run may not be offered. Non-personalized ads still use some information: see [Google’s explanation of non-personalized ads](https://support.google.com/admob/answer/7676680)."
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "heading": "Google’s and Android’s own controls",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Reset or delete your device’s advertising ID in Android’s settings, usually under Privacy, then Ads. Google uses it to limit how often you see the same ad and to count how ads perform. See [Google’s advertising ID page](https://support.google.com/googleplay/answer/3405269).",
+            "If you have a Google Account, manage how Google personalizes ads in other apps and on websites in [My Ad Center](https://myadcenter.google.com/).",
+            "Read [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "heading": "Erase your progress",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your settings, records, Naval Credits and items are saved on your device. Alan has no copy."
+        },
+        {
+          "type": "warning",
+          "text": "Erasing them cannot be undone. You lose your Naval Credits, items, records and settings on this device, and support cannot restore them."
+        },
+        {
+          "type": "steps",
+          "items": [
+            "Open your device’s Settings, then Apps, then Flak Tide.",
+            "Choose Storage.",
+            "Choose Clear storage or Clear data, and confirm."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The names can differ from one device to another. Uninstalling the game also removes what it saved on the device."
+        },
+        {
+          "type": "p",
+          "text": "If backup is turned on for your device, a copy of your progress may remain in your Google Account and come back when you install the game again. It holds your records, Naval Credits, items and the runs you continued. It does not hold your settings or your choices about ads, so on a new device the game starts with its usual settings and checks again whether to ask you about ads. You can manage or delete the copy in [your device’s backup settings](https://support.google.com/android/answer/2819582)."
+        }
+      ]
+    },
+    {
+      "id": "support-messages",
+      "heading": "See, correct or delete what Alan holds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What Alan holds is what you have sent by email: your address, your messages and your attachments. To ask for a copy, a correction or deletion, write from the address you used before."
+        },
+        {
+          "type": "p",
+          "text": "Messages and attachments are deleted 90 days after your question is resolved. You can ask for that sooner. Alan will do it when the request is valid, unless the law requires them to be kept."
+        },
+        {
+          "type": "p",
+          "text": "[Email a privacy request](mailto:alangarcia2096@gmail.com?subject=Flak%20Tide%20privacy%20inquiry), or copy this address into the mail service you use:"
+        },
+        {
+          "type": "email"
+        },
+        {
+          "type": "p",
+          "text": "Say what you would like done. Please don’t send your advertising ID, passwords or payment details: they are not needed. Alan cannot look up or delete information that Google holds."
+        }
+      ]
+    },
+    {
+      "id": "what-this-page-does-not-do",
+      "heading": "What this page does not do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reading this page or emailing support does not change your ad choice in the game, a permission on your device or information held by Google. Only the steps above do. Nothing on this page is a switch, and it does not recognize you or your device."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "heading": "More help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For anything else, see [support](/games/support)."
+        }
+      ]
+    }
+  ]
+}
