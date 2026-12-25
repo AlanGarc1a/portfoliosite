@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next-policy-preview/
 /out/
 
 # production

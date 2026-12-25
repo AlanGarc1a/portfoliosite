@@ -13,12 +13,18 @@ type NavLink = {
 };
 
 const navLinks: NavLink[] = [
-  { id: 1, name: "About", href: "#about" },
-  { id: 2, name: "Experience", href: "#experience" },
-  { id: 3, name: "Projects", href: "#projects" },
-  { id: 4, name: "Skills", href: "#skills" },
-  { id: 5, name: "Contact", href: "#contact" },
+  // "/#…" so the homepage sections can be reached from every page.
+  { id: 1, name: "About", href: "/#about" },
+  { id: 2, name: "Experience", href: "/#experience" },
+  { id: 3, name: "Projects", href: "/#projects" },
+  { id: 4, name: "Games", href: "/games" },
+  { id: 5, name: "Skills", href: "/#skills" },
+  { id: 6, name: "Contact", href: "/#contact" },
 ];
+
+/** A page link is current on that page and on the pages under it. */
+const isCurrent = (pathname: string, href: string) =>
+  pathname === href || pathname.startsWith(`${href}/`);
 
 const easing: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -43,7 +49,7 @@ const Navbar = () => {
         {/* Desktop links */}
         <ul className="hidden md:flex items-center gap-8" role="list">
           {navLinks.map((link) => {
-            const isActive = pathname === link.href;
+            const isActive = isCurrent(pathname, link.href);
             return (
               <li key={link.id}>
                 <Link
@@ -89,7 +95,7 @@ const Navbar = () => {
           >
             <ul role="list" className="flex flex-col px-8 py-4 gap-1">
               {navLinks.map((link, index) => {
-                const isActive = pathname === link.href;
+                const isActive = isCurrent(pathname, link.href);
                 return (
                   <motion.li
                     key={link.id}

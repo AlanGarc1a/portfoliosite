@@ -60,6 +60,8 @@ const Contact = () => {
   ) => {
     const { id, value } = e.target;
     setFormData((prev) => ({ ...prev, [id]: value }));
+    // "Sent" and "went wrong" are about the last message, not the one being written now
+    if (submitState !== "loading") setSubmitState("idle");
 
     // clear the error for this field as the user types
     if (emailErrors[id as keyof Email]) {
@@ -69,6 +71,7 @@ const Contact = () => {
 
   const handleEmailSubmit = async (e: React.SubmitEvent) => {
     e.preventDefault();
+    if (submitState === "loading") return;
     const result = emailSchema.safeParse(formData);
 
     if (!result.success) {
@@ -78,6 +81,7 @@ const Contact = () => {
         email: fieldErrors.email?.[0],
         message: fieldErrors.message?.[0],
       });
+      setSubmitState("idle");
       return;
     }
 
