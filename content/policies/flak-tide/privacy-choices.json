@@ -59,7 +59,7 @@
         {
           "type": "list",
           "items": [
-            "Reset or delete your device’s advertising ID in Android’s settings, usually under Privacy, then Ads. Google uses it to limit how often you see the same ad and to count how ads perform. See [Google’s advertising ID page](https://support.google.com/googleplay/answer/3405269).",
+            "Reset or delete your device’s advertising ID in Android’s settings, usually under Privacy, then Ads. Google uses it to limit how often you see the same ad and to count how ads perform. See [Google’s advertising ID page](https://support.google.com/googleplay/android-developer/answer/6048248).",
             "If you have a Google Account, manage how Google personalizes ads in other apps and on websites in [My Ad Center](https://myadcenter.google.com/).",
             "Read [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)."
           ]

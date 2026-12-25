@@ -115,7 +115,7 @@
             "If your answer can be changed later, open Settings from the main menu and choose PRIVACY OPTIONS. The button is there only when Google’s consent tool says it must be offered.",
             "Whatever you answer, the game asks for non-personalized ads only. Refusing does not stop you from playing. You may then see fewer ads or none, and the video that continues a run may not be offered.",
             "If the game cannot check your consent, for example because you are offline, it runs without ads.",
-            "You can reset or delete your advertising ID in Android’s settings, usually under Privacy, then Ads. Google explains how on its [advertising ID page](https://support.google.com/googleplay/answer/3405269).",
+            "You can reset or delete your advertising ID in Android’s settings, usually under Privacy, then Ads. Google explains how on its [advertising ID page](https://support.google.com/googleplay/android-developer/answer/6048248).",
             "If you have a Google Account, you can manage how Google personalizes ads in other apps and on websites in [My Ad Center](https://myadcenter.google.com/)."
           ]
         },
